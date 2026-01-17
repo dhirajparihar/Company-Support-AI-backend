@@ -1,0 +1,114 @@
+[
+  {
+    "name": "Flipkart",
+    "website": "https://www.flipkart.com",
+    "email": "Not Available",
+    "phone": "1800 202 9898",
+    "hasAI": "Yes",
+    "aiType": "In-house Chatbot"
+  },
+  {
+    "name": "Nykaa",
+    "website": "https://www.nykaa.com",
+    "email": "support@nykaa.com",
+    "phone": "1800-267-4444",
+    "hasAI": "Yes",
+    "aiType": "In-house"
+  },
+  {
+    "name": "Amazon",
+    "website": "https://www.amazon.com",
+    "email": "Not Available",
+    "phone": "1-888-280-4331",
+    "hasAI": "Yes",
+    "aiType": "In-house"
+  },
+  {
+    "name": "Myntra",
+    "website": "https://www.myntra.com",
+    "email": "Not Available",
+    "phone": "+91-80-61561999",
+    "hasAI": "Yes",
+    "aiType": "In-house"
+  },
+  {
+    "name": "vartrado",
+    "website": "https://vartrado.com",
+    "email": "Not Available",
+    "phone": "Not Available",
+    "hasAI": "No",
+    "aiType": "Not Available"
+  },
+  {
+    "name": "Meesho",
+    "website": "https://www.meesho.com",
+    "email": "Not Available",
+    "phone": "Not Available",
+    "hasAI": "Yes",
+    "aiType": "In-house"
+  },
+  {
+    "name": "Amazon",
+    "website": "https://www.amazon.com",
+    "email": "cs-reply@amazon.com",
+    "phone": "1-888-280-4331",
+    "hasAI": "Not Available",
+    "aiType": "Not Available"
+  },
+  {
+    "name": "Apple",
+    "website": "https://support.apple.com",
+    "email": "Not Available",
+    "phone": "1-800-275-2273",
+    "hasAI": "Yes",
+    "aiType": "Apple Support Chat"
+  },
+  {
+    "name": "Pepsi",
+    "website": "https://www.pepsi.com",
+    "email": "Not Available",
+    "phone": "1-800-433-2652",
+    "hasAI": "Not Available",
+    "aiType": "Not Available"
+  },
+  {
+    "name": "Budweiser",
+    "website": "https://www.budweiser.com",
+    "email": "Not Available",
+    "phone": "1-800-DIAL-BUD",
+    "hasAI": "Not Available",
+    "aiType": "Not Available"
+  },
+  {
+    "name": "Nestlé",
+    "website": "https://www.nestleusa.com",
+    "email": "Not Available",
+    "phone": "+1-800-225-2270",
+    "hasAI": "Yes",
+    "aiType": "Not Available"
+  },
+  {
+    "name": "HP",
+    "website": "https://support.hp.com",
+    "email": "Not Available",
+    "phone": "1-800-407-4005",
+    "hasAI": "Yes",
+    "aiType": "HP Virtual Agent"
+  },
+  {
+    "name": "Hyundai",
+    "website": "https://owners.hyundaiusa.com",
+    "email": "customercare@hyundaiusa.com",
+    "phone": "1-800-633-5151",
+    "hasAI": "Not Available",
+    "aiType": "Not Available"
+  },
+  {
+    "name": "Burberry",
+    "website": "https://www.burberry.com",
+    "email": "customerservice@burberry.com",
+    "phone": "1-877-217-4085",
+    "hasAI": "No",
+    "aiType": "Not Available"
+  }
+]
